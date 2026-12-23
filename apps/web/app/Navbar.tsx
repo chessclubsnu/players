@@ -24,7 +24,7 @@ export default function Navbar() {
         <div className="text-white grid grid-cols-[20%_1fr_20%] items-center px-0">
           {/* 로고 */}
           <div className="grid grid-cols-[90%_1fr]">
-            <Link href="/" className="flex flex-row justify-start md:hover:brightness-50 transition-all duration-300 cursor-pointer
+            <Link href="/" className="flex flex-row justify-start md:active:brightness-50 transition-all duration-200 cursor-pointer
               active:brightness-50 p-0">
               <Image 
               src="/image/svg_logo.svg"
@@ -42,10 +42,11 @@ export default function Navbar() {
           </div>
 
           {/* 데스크탑 메뉴 */}
-          <div className="invisible md:visible md:flex justify-center gap-8 font-normal font-notoSerif transition-all duration-300">
-            <Link href="/hall-of-fame" className="inline-block md:hover:brightness-50">Hall of Fame</Link>
-            <Link href="/ratings" className="inline-block md:hover:brightness-50">Ratings</Link>
-            <Link href="/head-to-head" className="inline-block md:hover:brightness-50">Head-to-Head</Link>
+          <div className="invisible lg:visible lg:flex justify-center gap-4 lg:gap-8 font-normal font-notoSerif transition-all duration-300">
+            <Link href="/hall-of-fame" className="hidden lg:inline-block lg:hover:brightness-50">Hall of Fame</Link>
+            <Link href="/head-to-head" className="hidden lg:inline-block lg:hover:brightness-50">Head-to-Head</Link>
+            <Link href="/ratings" className="hidden lg:inline-block lg:hover:brightness-50">Ratings</Link>
+            <Link href="/tournaments" className="inline-block lg:hover:brightness-50">Tournaments</Link>
           </div>
 
           {/* 데스크탑 소셜 아이콘 */}
@@ -55,7 +56,7 @@ export default function Navbar() {
                 rel="noreferrer" 
                 aria-label="Instagram"
                 style={{ color: "#E1306C" }}
-                className="hidden md:flex flex-row md:hover:brightness-50 transition-all duration-300 cursor-pointer">
+                className="hidden lg:flex flex-row lg:hover:brightness-50 transition-all duration-200 cursor-pointer">
               <SiInstagram size={26} />
             </a>
             <a href="http://pf.kakao.com/_bsqzX/chat"
@@ -64,27 +65,27 @@ export default function Navbar() {
                 aria-label="카톡채널" 
                 style={{ color: "#FEE500", backgroundColor: "#3C1E1E", 
                     borderRadius: "4px", padding: "2px" }} 
-                className="hidden md:flex flex-row md:hover:brightness-50 transition-all duration-300 cursor-pointer">
+                className="hidden lg:flex flex-row lg:hover:brightness-50 transition-all duration-200 cursor-pointer">
               <SiKakaotalk size={22} />
             </a>
 
             {/* 모바일 햄버거 버튼 */}
             <button
-              className="md:hidden relative w-10 h-10 flex items-center justify-end cursor-pointer"
+              className="lg:hidden relative w-10 h-10 flex items-center justify-end cursor-pointer"
               onClick={() => setOpen(!open)}
             >
               <span
-                className={`absolute transition-all duration-300 ${
+                className={`absolute transition-all duration-200 ${
                   open ? 'rotate-45' : '-translate-y-2'
                 } w-6 h-0.5 bg-white`}
               />
               <span
-                className={`absolute transition-all duration-300 ${
+                className={`absolute transition-all duration-200 ${
                   open ? 'opacity-0' : ''
                 } w-6 h-0.5 bg-white`}
               />
               <span
-                className={`absolute transition-all duration-300 ${
+                className={`absolute transition-all duration-200 ${
                   open ? '-rotate-45' : 'translate-y-2'
                 } w-6 h-0.5 bg-white`}
               />
@@ -123,11 +124,14 @@ export default function Navbar() {
           <Link href="/hall-of-fame" onClick={() => setOpen(false)} className="text-white active:text-gray-500 font-notoSerif">
             Hall of Fame
           </Link>
+          <Link href="/head-to-head" onClick={() => setOpen(false)} className="text-white active:text-gray-500 font-notoSerif">
+            Head-to-Head
+          </Link>
           <Link href="/ratings" onClick={() => setOpen(false)} className="text-white active:text-gray-500 font-notoSerif">
             Ratings
           </Link>
-          <Link href="/head-to-head" onClick={() => setOpen(false)} className="text-white active:text-gray-500 font-notoSerif">
-            Head-to-Head
+          <Link href="/tournaments" onClick={() => setOpen(false)} className="text-white active:text-gray-500 font-notoSerif">
+            Tournaments
           </Link>
 
           <div className="flex gap-4 mt-4">

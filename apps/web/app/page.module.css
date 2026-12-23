@@ -171,3 +171,21 @@ button.secondary {
     text-underline-offset: 4px;
   }
 }
+
+@media screen and (max-width: 767px) {
+  .card {
+    display: block;
+    padding: 1.5rem 2rem 2rem 2rem;
+    border-radius: 1.5rem;
+    border: 1px solid #ddd;
+    width: 55%;
+
+    font-family: var(--font-notoSerif);
+    font-size: clamp(0.6rem, 3vw, 1.125rem);
+    font-weight: normal;
+    text-align: left;
+    text-decoration: none;
+    color: white;
+    transition: 0.2s;
+  }
+}

@@ -13,10 +13,10 @@
 }
 
 :root {
-  --main-color: #0070f3;      /* 메인 브랜드 색상 */
-  --font-size-base: 16px;     /* 기본 폰트 크기 */
-  --card-padding: 1.5rem;     /* 카드 여백 */
-  --bg-gray: #f4f4f4;         /* 배경색 */
+  --main-color: #0070f3;
+  --font-size-base: 16px;
+  --card-padding: 1.5rem;
+  --bg-gray: #f4f4f4;
 }
 
 html,
